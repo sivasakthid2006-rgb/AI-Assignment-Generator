@@ -1,0 +1,42 @@
+=============================================
+AI ASSIGNMENT GENERATOR
+=============================================
+Topic: Data Science
+
+PROBLEM STATEMENT:
+Create an assignment to learn data analysis techniques.
+
+LEARNING OBJECTIVES:
+- Understand data science concepts
+- Learn data cleaning
+- Practice data visualization
+
+ASSIGNMENT QUESTIONS:
+1. What is Data Science?
+2. Explain data cleaning.
+3. What is data visualization?
+4. Explain exploratory data analysis.
+
+SAMPLE SOLUTIONS:
+1. Data Science extracts useful information from data.
+2. Data cleaning removes errors and missing values.
+3. Data visualization presents data using charts.
+4. EDA helps understand patterns in a dataset.
+
+DIFFICULTY TAGS:
+Question 1: Beginner
+Question 2: Beginner
+Question 3: Intermediate
+Question 4: Intermediate
+
+ASSESSMENT RUBRIC:
+Understanding: 30
+Accuracy: 30
+Practical Application: 25
+Presentation: 15
+Total: 100 marks
+
+NLP KEYWORDS:
+['data', 'science', 'explain', 'cleaning', 'visualization', 'exploratory', 'analysis']
+
+Assignment report generated successfully!

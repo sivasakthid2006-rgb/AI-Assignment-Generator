@@ -1,0 +1,42 @@
+=============================================
+AI ASSIGNMENT GENERATOR
+=============================================
+Topic: Python
+
+PROBLEM STATEMENT:
+Create an assignment to understand Python programming basics.
+
+LEARNING OBJECTIVES:
+- Understand Python basics
+- Learn variables and data types
+- Practice loops and functions
+
+ASSIGNMENT QUESTIONS:
+1. What is Python?
+2. Explain variables in Python.
+3. Give an example of loops.
+4. How are functions used in programming?
+
+SAMPLE SOLUTIONS:
+1. Python is a high-level programming language.
+2. Variables are used to store data.
+3. Loops repeat a block of code.
+4. Functions are reusable blocks of code.
+
+DIFFICULTY TAGS:
+Question 1: Beginner
+Question 2: Beginner
+Question 3: Intermediate
+Question 4: Intermediate
+
+ASSESSMENT RUBRIC:
+Understanding: 30
+Accuracy: 30
+Practical Application: 25
+Presentation: 15
+Total: 100 marks
+
+NLP KEYWORDS:
+['python', 'explain', 'variables', 'example', 'loops', 'functions', 'programming']
+
+Assignment report generated successfully!

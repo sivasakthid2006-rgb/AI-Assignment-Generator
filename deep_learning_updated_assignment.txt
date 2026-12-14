@@ -1,0 +1,42 @@
+=============================================
+AI ASSIGNMENT GENERATOR
+=============================================
+Topic: Deep Learning
+
+PROBLEM STATEMENT:
+Create an assignment to understand deep learning concepts.
+
+LEARNING OBJECTIVES:
+- Understand neural networks
+- Learn deep learning concepts
+- Explore CNN and transformers
+
+ASSIGNMENT QUESTIONS:
+1. What is Deep Learning?
+2. Explain how neural networks work.
+3. Describe an application of CNN.
+4. What are the benefits of transformers?
+
+SAMPLE SOLUTIONS:
+1. Deep Learning uses multi-layer neural networks.
+2. Neural networks learn patterns from data.
+3. CNNs are commonly used in image recognition.
+4. Transformers are useful for processing sequences.
+
+DIFFICULTY TAGS:
+Question 1: Beginner
+Question 2: Beginner
+Question 3: Intermediate
+Question 4: Intermediate
+
+ASSESSMENT RUBRIC:
+Understanding: 30
+Accuracy: 30
+Practical Application: 25
+Presentation: 15
+Total: 100 marks
+
+NLP KEYWORDS:
+['deep', 'learning', 'explain', 'neural', 'networks', 'work', 'describe', 'application', 'cnn', 'benefits', 'transformers']
+
+Assignment report generated successfully!

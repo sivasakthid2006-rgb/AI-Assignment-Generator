@@ -1,0 +1,42 @@
+=============================================
+AI ASSIGNMENT GENERATOR
+=============================================
+Topic: Machine Learning
+
+PROBLEM STATEMENT:
+Create an assignment to understand machine learning concepts.
+
+LEARNING OBJECTIVES:
+- Understand machine learning basics
+- Learn supervised learning
+- Understand prediction models
+
+ASSIGNMENT QUESTIONS:
+1. What is Machine Learning?
+2. Explain supervised learning.
+3. Describe an application of classification.
+4. What are the advantages of regression?
+
+SAMPLE SOLUTIONS:
+1. Machine Learning enables computers to learn from data.
+2. Supervised learning uses labelled training data.
+3. Classification predicts categories or classes.
+4. Regression is used to predict numerical values.
+
+DIFFICULTY TAGS:
+Question 1: Beginner
+Question 2: Beginner
+Question 3: Intermediate
+Question 4: Intermediate
+
+ASSESSMENT RUBRIC:
+Understanding: 30
+Accuracy: 30
+Practical Application: 25
+Presentation: 15
+Total: 100 marks
+
+NLP KEYWORDS:
+['machine', 'learning', 'explain', 'supervised', 'describe', 'application', 'classification', 'advantages', 'regression']
+
+Assignment report generated successfully!
